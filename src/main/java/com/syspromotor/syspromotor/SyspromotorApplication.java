@@ -36,11 +36,7 @@ CommandLineRunner initDatabase(PromotorRepository repository) {
             System.out.println("Encontrado: " + item.getNome() + " | ID: " + item.getId());
         });
 
-        System.out.println("\n--- 🔍 2. SELECT BY ID (findById) ---");
-        Promotor pEncontrado = repository.findById(p1.getId()).orElse(null);
-        if(pEncontrado != null) {
-            System.out.println("Achei pelo ID: " + pEncontrado.getNome());
-        }
+
 
         System.out.println("\n--- 🔍 3. SELECT POR NOME (Customizado) ---");
     

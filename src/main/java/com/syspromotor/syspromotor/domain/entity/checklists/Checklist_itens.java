@@ -1,4 +1,4 @@
-package com.syspromotor.syspromotor.domain.entity;
+package com.syspromotor.syspromotor.domain.entity.checklists;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -26,9 +26,18 @@ public class Checklist_itens {
    @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Setter(lombok.AccessLevel.NONE) 
-    private Integer id_item;   
-    private Integer id_check;
+    @Column(nullable = false,name = "id_item")
+    private Long id_item;   
+
+    @Column(nullable = false,name = "id_check")
+    private Long id_check;
+
+    @Column(nullable = false,name = "pergunta_ordem")
     private Integer pergunta_ordem;
+
+    @Column(nullable = false,name = "pergunta_texto")
     private String pergunta_texto;
+
+    @Column(nullable = false,name = "tipo_pergunta")
     private String tipo_pergunta;
 }

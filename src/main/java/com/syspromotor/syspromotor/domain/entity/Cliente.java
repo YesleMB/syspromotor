@@ -25,16 +25,39 @@ public class Cliente {
          @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Setter(lombok.AccessLevel.NONE) 
-    private Integer codcli;
+    @Column(nullable = false,name = "codcli")
+    private Long id;
 
-        @Column(nullable = false,length = 1)
+        @Column(nullable = false,length = 1,name = "tipopessoa")
         private String tipoPessoa;
-        @Column(nullable = false,length = 14)
+
+        @Column(nullable = false,length = 14,name = "cgc")
         private String cgc;
-        @Column(nullable = false,length = 255)
+
+        @Column(nullable = false,length = 255,name = "cliente")
         private String cliente;
-        @Column(nullable = false,length = 255)
+
+        @Column(nullable = false,length = 255,name = "fantasia")
         private String fantasia;
+
+        @Column(nullable = false,length = 2,name = "uf")
+        private String uf;
+
+        @Column(nullable = false,length = 255,name = "municipio")
+        private String municipio;
+
+        @Column(nullable = false,length = 255,name = "endereco")
+        private String endereco;
+
+        @Column(nullable = false,length = 10,name = "numero")
+        private int numero;
+
+        @Column(nullable = false,length = 255,name = "bairro")
+        private String bairro;
+
+
+
+
         
 
     

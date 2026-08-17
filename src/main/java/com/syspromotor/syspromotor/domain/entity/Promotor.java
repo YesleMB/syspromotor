@@ -29,26 +29,39 @@ public class Promotor {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Setter(lombok.AccessLevel.NONE) 
-    private Integer id;
+    @Column(nullable = false,name = "id")
+    private Long id;
 
-    @Column(nullable = false, length = 150)
+    @Column(nullable = false, length = 150,name = "nome")
     private String nome;
-    @Column(nullable = false, length = 150)
+    
+    @Column(nullable = false, length = 150,name = "sobrenome")
     private String sobrenome;
-    @Column(nullable = false, length = 9)
+    
+    @Column(nullable = false, length = 9,name = "cep")
     private String cep;
-    @Column(nullable = false, length = 250)
+   
+    @Column(nullable = false, length = 250,name = "endereco")
     private String endereco;
-    @Column(nullable = false, length = 20)
+    
+    @Column(nullable = false, length = 20,name = "numero")
     private String numero;
-    @Column(nullable = false, length = 100)
+    
+    @Column(nullable = false, length = 100,name = "bairro")
     private String bairro;
-    @Column(nullable = false, length = 255)
+    
+    @Column(nullable = false, length = 255,name = "municipio")
     private String municipio;
-    @Column(nullable = false, length = 2)
+    
+    @Column(nullable = false, length = 2,name = "uf")
     private String uf;
-    @Column(length = 2)
+    
+    @Column(length = 2,name = "tipoFunc")
     private String tipoFunc;
 
-    
+    @Column(nullable = false, length = 14,name = "email")
+    private String email;
+
+    @Column(nullable = false, length = 11,name = "senha")
+    private String senha;
 }
